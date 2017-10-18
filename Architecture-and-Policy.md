@@ -2,7 +2,7 @@ Branches policy:
 
 * master : not used for development, only for tagging releases
 * clean/develop : branch sync with spack develop 
-* develop: branch for internal development
+* develop : branch for internal development
 * feature/<feature-name> : branch for adding a new feature
 
 
@@ -11,4 +11,3 @@ Architecture:
 * Github spack repository with versioned recipies 
 * Spack instance on Marconi under propro01 user 
 * Spack test script that uploads results on CDash and triggered by the user or automatically
-
