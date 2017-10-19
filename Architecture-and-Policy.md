@@ -4,6 +4,7 @@ Branches policy:
 * clean/develop : branch sync with spack develop 
 * develop : branch for internal development
 * feature/<feature-name> : branch for adding a new feature
+* pr/<pr-name> : branch for making a Pull Request to LLNL/Spack
 
 
 Architecture:
