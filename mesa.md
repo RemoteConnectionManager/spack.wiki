@@ -1,4 +1,4 @@
-# How to install mesa 17.2.3 with llvm 5.0.0
+### How to install mesa 17.2.3 with llvm 5.0.0
 
 * spack install gcc@6.4.0
 * spack compiler find
