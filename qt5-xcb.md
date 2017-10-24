@@ -1,6 +1,7 @@
 Big change in Qt5:
 * https://www.phoronix.com/scan.php?page=news_item&px=MTE4NTk
 * https://xcb.freedesktop.org/opengl/
+* http://doc.qt.io/qt-5/linux-requirements.html
 
 if XCB_USE_GLX and XCB_USE_EGL are not defined you get the following error:
 * QXcbIntegration: Cannot create platform OpenGL context, neither GLX nor EGL are enabled 
